@@ -1,0 +1,24 @@
+{
+  "epochs": 30,
+  "seeds": [
+    4560,
+    4561,
+    4562
+  ],
+  "lr": 0.0005,
+  "batch_size": 4,
+  "split_counts": [
+    147,
+    35,
+    53
+  ],
+  "extra_horizontal_flip": false,
+  "extra_vertical_flip": false,
+  "train_orientation_iou": [
+    0.24706266820430756,
+    0.20614035427570343,
+    0.21026146411895752,
+    0.17719723284244537
+  ],
+  "seconds": 51.51271449998603
+}

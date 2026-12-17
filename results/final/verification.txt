@@ -1,0 +1,3 @@
+Verified independent checkpoint predictions and metrics for ['l1', 'cgan', 'balanced_cgan']
+Verified independent checkpoint predictions and metrics for ['balanced_l1']
+PASS: disjoint dates, no identical target crossing partitions, 12 checkpoints and 636 held-out predictions.

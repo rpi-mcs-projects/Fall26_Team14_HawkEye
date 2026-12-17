@@ -1,0 +1,30 @@
+{
+  "seed": 4560,
+  "train_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "monitor_ids": [
+    9,
+    10,
+    13,
+    14
+  ],
+  "threshold": 0.06274509803921569,
+  "learning_rate": 0.0001,
+  "batch_size": 2,
+  "adam_betas": [
+    0.5,
+    0.999
+  ],
+  "lambda_reconstruction": 1000,
+  "target": "normalized JPEG intensity",
+  "device": "cpu",
+  "planned_comparison_steps": 2000
+}

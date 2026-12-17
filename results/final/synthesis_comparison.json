@@ -1,0 +1,15 @@
+{
+  "synthetic_one_scene": {
+    "peak_range_m": 6.625,
+    "voxels_above_minus20_dB_pct": 6.799825032552083,
+    "front_above_minus20_dB_pct": 99.951171875
+  },
+  "measured_train_median": {
+    "peak_range_m": 6.375,
+    "voxels_above_minus20_dB_pct": 0.4053751627604167,
+    "front_above_minus20_dB_pct": 18.701171875
+  },
+  "train_pairs": 147,
+  "cutoff_db": -20,
+  "scope": "Each volume normalized to its own peak. Grid statistics are descriptive."
+}

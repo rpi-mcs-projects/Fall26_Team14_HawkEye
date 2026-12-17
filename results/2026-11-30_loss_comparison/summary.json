@@ -1,0 +1,111 @@
+{
+  "config": {
+    "seed": 4560,
+    "train_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "monitor_ids": [
+      9,
+      10,
+      13,
+      14
+    ],
+    "threshold": 0.06274509803921569,
+    "learning_rate": 0.0001,
+    "batch_size": 2,
+    "adam_betas": [
+      0.5,
+      0.999
+    ],
+    "lambda_reconstruction": 1000,
+    "target": "normalized JPEG intensity",
+    "device": "cpu",
+    "planned_comparison_steps": 2000
+  },
+  "runs": {
+    "single_image": {
+      "completed_steps": 1000,
+      "runtime_seconds": 7.690782541998487,
+      "initial_generator_sha256": "ccee48cbf666e2afaff3a6f2514af56bc98dbf806659e3b06fe67d77024ed3d1",
+      "batch_order_sha256": "63d550c21c415164b81faece6366d090771fafffb893b49d79b2c912dd3b697b"
+    },
+    "original_cgan": {
+      "completed_steps": 2000,
+      "runtime_seconds": 44.55651916599891,
+      "initial_generator_sha256": "ccee48cbf666e2afaff3a6f2514af56bc98dbf806659e3b06fe67d77024ed3d1",
+      "batch_order_sha256": "c2d1c3725ddfbd1030f3bd6eb9758918ccae9348c3f2fcaa9b250f5462ab2609"
+    },
+    "balanced_cgan": {
+      "completed_steps": 2000,
+      "runtime_seconds": 46.02434612499928,
+      "initial_generator_sha256": "ccee48cbf666e2afaff3a6f2514af56bc98dbf806659e3b06fe67d77024ed3d1",
+      "batch_order_sha256": "c2d1c3725ddfbd1030f3bd6eb9758918ccae9348c3f2fcaa9b250f5462ab2609"
+    },
+    "balanced_l1": {
+      "completed_steps": 2000,
+      "runtime_seconds": 28.25496345799911,
+      "initial_generator_sha256": "ccee48cbf666e2afaff3a6f2514af56bc98dbf806659e3b06fe67d77024ed3d1",
+      "batch_order_sha256": "c2d1c3725ddfbd1030f3bd6eb9758918ccae9348c3f2fcaa9b250f5462ab2609"
+    }
+  },
+  "common_comparison_step": 2000,
+  "single_image": {
+    "mae": 0.03859041631221771,
+    "foreground_mae": 0.04395635053515434,
+    "background_mae": 0.03707532212138176,
+    "iou": 0.7393144744992773,
+    "fnr": 0.007484407484407485,
+    "fpr": 0.09670097444527061
+  },
+  "single_image_steps": 1000,
+  "comparison": [
+    {
+      "model": "original_cgan",
+      "step": 2000,
+      "mae": 0.07405861187726259,
+      "foreground_mae": 0.5500601828098297,
+      "background_mae": 0.00038412785215768963,
+      "iou": 0.0,
+      "fnr": 1.0,
+      "fpr": 0.0
+    },
+    {
+      "model": "balanced_cgan",
+      "step": 2000,
+      "mae": 0.134045435115695,
+      "foreground_mae": 0.2594188116490841,
+      "background_mae": 0.10692201368510723,
+      "iou": 0.364139960002277,
+      "fnr": 0.20545150564635484,
+      "fpr": 0.2103748273493753
+    },
+    {
+      "model": "balanced_l1",
+      "step": 2000,
+      "mae": 0.13402629271149635,
+      "foreground_mae": 0.25753549486398697,
+      "background_mae": 0.10723006911575794,
+      "iou": 0.36443927726414244,
+      "fnr": 0.2021037342114943,
+      "fpr": 0.21240627646347648
+    },
+    {
+      "model": "all_background",
+      "step": 2000,
+      "mae": 0.07405808661133051,
+      "foreground_mae": 0.5500601828098297,
+      "background_mae": 0.0003835062052530702,
+      "iou": 0.0,
+      "fnr": 1.0,
+      "fpr": 0.0
+    }
+  ],
+  "checks": "PASS: balanced loss arithmetic, finite gradients, metric edge cases, identical initialization and batch order"
+}
