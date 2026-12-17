@@ -1,4 +1,5 @@
-# Recovering car shapes from millimeter-wave radar
+# Recovering car shapes from millimeter-wave radar (ECSE-4560)
+Author: Amaan Mahammad
 
 [Final report](HawkEye_Final_Report.pdf) · [Presentation](HawkEye_Presentation.pdf) · [Original HawkEye paper](sources/hawkeye_cvpr2020.pdf)
 
